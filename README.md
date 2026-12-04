@@ -14,3 +14,14 @@ Minimal, zero-dependency **ISO 13616 / Mod 97-10** IBAN validators in **8 langua
 | C++17 | [`cpp/`](./cpp/) | `cpp/iban_check.cpp` | `g++ -std=c++17 cpp/iban_check.cpp -o /tmp/iban && /tmp/iban` |
 | Java | [`java/`](./java/) | `java/IbanCheck.java` | `java java/IbanCheck.java NL91ABNA0417164300` |
 | VBA (Excel) | [`vba/`](./vba/) | `vba/IbanCheck.bas` | Import into Excel VBA (`Alt+F11`) -> `=IsValidIBAN(A1)` |
+
+## Live Browser Demo (GitHub Pages)
+
+Once GitHub Pages is enabled for this repository:
+`https://dmitrenkoivan.github.io/iban-validation-scripts/html/`
+
+## Related Projects
+
+- [iban-validator](https://github.com/dmitrenkoivan/iban-validator) — Full Python package, CLI & unit tests for ISO 13616 IBAN validation (91 countries)
+- [isin-validator](https://github.com/dmitrenkoivan/isin-validator) — Full Python package, CLI & unit tests for ISO 6166 ISIN validation
+- [isin-validation-scripts](https://github.com/dmitrenkoivan/isin-validation-scripts) — Single-file ISIN validators in 8 languages
