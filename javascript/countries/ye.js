@@ -1,0 +1,2 @@
+const ok=r=>{let s=r.replace(/\s+/g,"").toUpperCase(),m=0;if(!/^YE\d{2}[A-Z0-9]{26}$/.test(s))return !1;for(let c of s.slice(4)+s.slice(0,4))for(let d of c>"9"?""+(c.charCodeAt()-55):c)m=(m*10+ +d)%97;return m===1;};
+for(let a of process.argv.slice(2).length?process.argv.slice(2):["YE00"+ "0"*26])console.log(a,ok(a)?"VALID":"INVALID");

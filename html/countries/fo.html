@@ -1,0 +1,11 @@
+<!doctype html><meta charset="utf-8"><title>IBAN Check — FO</title>
+<input id="i" size="38" placeholder="FO (18 chars)"><button onclick="c()">Check</button> <b id="r"></b>
+<script>
+function c(){
+  let s=i.value.replace(/\s+/g,"").toUpperCase(),m=0;
+  if(!/^FO\d{2}[A-Z0-9]{14}$/.test(s))return r.textContent="INVALID";
+  for(let ch of s.slice(4)+s.slice(0,4))
+    for(let d of (ch>"9"?""+(ch.charCodeAt()-55):ch))m=(m*10+ +d)%97;
+  r.textContent=m===1?"VALID":"INVALID";
+}
+</script>
