@@ -26,3 +26,7 @@ Once GitHub Pages is enabled for this repository:
 - [isin-validator](https://github.com/dmitrenkoivan/isin-validator) — Full Python package, CLI & unit tests for ISO 6166 ISIN validation
 - [isin-enricher](https://github.com/dmitrenkoivan/isin-enricher) — Live ISIN enrichment via OpenFIGI & GLEIF APIs (no local database)
 - [isin-validation-scripts](https://github.com/dmitrenkoivan/isin-validation-scripts) — Single-file ISIN validators in 8 languages
+
+## License & Legal Notice
+
+Released under the [MIT License](./LICENSE). Implements the public ISO 13616 / ISO 7064 (Mod 97-10) algorithm and public country-length metadata without redistributing any proprietary SWIFT directories. Provided as-is for engineering and reference use.
