@@ -1,6 +1,6 @@
 # IBAN Validation Scripts (Multi-Language Collection)
 
-Minimal, zero-dependency **ISO 13616 / Mod 97-10** IBAN validators in **8 languages/formats**. Each language folder includes:
+Minimal, zero-dependency **ISO 13616 / Mod 97-10** IBAN validators in **9 languages/formats**. Each language folder includes:
 - **1 all-countries script** covering all **91** IBAN Registry countries, and
 - **91 separate per-country scripts** under `countries/`.
 
@@ -13,6 +13,7 @@ Minimal, zero-dependency **ISO 13616 / Mod 97-10** IBAN validators in **8 langua
 | C# | [`csharp/`](./csharp/) | `csharp/IbanCheck.cs` | Compile with `csc` / `dotnet` |
 | C++17 | [`cpp/`](./cpp/) | `cpp/iban_check.cpp` | `g++ -std=c++17 cpp/iban_check.cpp -o /tmp/iban && /tmp/iban` |
 | Java | [`java/`](./java/) | `java/IbanCheck.java` | `java java/IbanCheck.java NL91ABNA0417164300` |
+| Go | [`go/`](./go/) | `go/iban_check.go` | `go run go/iban_check.go NL91ABNA0417164300` |
 | VBA (Excel) | [`vba/`](./vba/) | `vba/IbanCheck.bas` | Import into Excel VBA (`Alt+F11`) -> `=IsValidIBAN(A1)` |
 
 ## Live Browser Demo (GitHub Pages)
