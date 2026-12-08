@@ -25,6 +25,8 @@ Once GitHub Pages is enabled for this repository:
 
 - [iban-validator](https://github.com/dmitrenkoivan/iban-validator) — Full Python package, CLI & unit tests for ISO 13616 IBAN validation (91 countries)
 - [iban-bank-lookup](https://github.com/dmitrenkoivan/iban-bank-lookup) — Live IBAN bank/BIC/EDRPOU lookup via OpenIBAN & NBU (`bank.gov.ua`)
+- [ua-bank-lookup](https://github.com/dmitrenkoivan/ua-bank-lookup) — Live Ukrainian bank lookup via NBU (`bank.gov.ua`)
+- [nbu-fx-rates](https://github.com/dmitrenkoivan/nbu-fx-rates) — Live NBU (`bank.gov.ua`) official exchange rates importer (EN/UA)
 - [isin-validator](https://github.com/dmitrenkoivan/isin-validator) — Full Python package, CLI & unit tests for ISO 6166 ISIN validation
 - [isin-enricher](https://github.com/dmitrenkoivan/isin-enricher) — Live ISIN enrichment via OpenFIGI & GLEIF APIs (no local database)
 - [isin-validation-scripts](https://github.com/dmitrenkoivan/isin-validation-scripts) — Single-file ISIN validators in 9 languages
