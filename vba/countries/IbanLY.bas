@@ -1,4 +1,6 @@
 Attribute VB_Name = "IbanLY"
+' Copyright (c) 2026 Ivan Dmytrenko (https://github.com/dmitrenkoivan/iban-validation-scripts)
+' SPDX-License-Identifier: Apache-2.0
 Option Explicit
 Public Function IsValidIBAN_LY(ByVal r As String) As Boolean
   Dim s As String,t As String,d As String,i As Long,j As Long,m As Long,c As Long

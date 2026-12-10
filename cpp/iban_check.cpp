@@ -1,3 +1,5 @@
+// Copyright (c) 2026 Ivan Dmytrenko (https://github.com/dmitrenkoivan/iban-validation-scripts)
+// SPDX-License-Identifier: Apache-2.0
 #include <iostream>
 #include <string>
 #include <unordered_map>
